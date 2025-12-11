@@ -1,0 +1,32 @@
+<div class="container">
+  <h2>Control del LED</h2>
+
+  <button (click)="encenderLed1()" class="btn btn-success">Encender LED 1</button>
+  <button (click)="apagarLed1()" class="btn btn-danger ms-2">Apagar LED 1</button>
+
+  <p class="mt-3">
+    Estado actual: 
+    <strong>{{ estadoLed1() ? 'ENCENDIDO' : 'APAGADO' }}</strong>
+  </p>
+    <button (click)="encenderLed2()" class="btn btn-success">Encender LED 2</button>
+  <button (click)="apagarLed2()" class="btn btn-danger ms-2">Apagar LED 2</button>
+
+  <p class="mt-3">
+    Estado actual: 
+    <strong>{{ estadoLed2() ? 'ENCENDIDO' : 'APAGADO' }}</strong>
+  </p>
+    <button (click)="encenderLed3()" class="btn btn-success">Encender LED 3</button>
+  <button (click)="apagarLed3()" class="btn btn-danger ms-2">Apagar LED 3</button>
+
+  <p class="mt-3">
+    Estado actual: 
+    <strong>{{ estadoLed3() ? 'ENCENDIDO' : 'APAGADO' }}</strong>
+  </p>
+    <button (click)="encenderLed4()" class="btn btn-success">Encender LED 4</button>
+  <button (click)="apagarLed4()" class="btn btn-danger ms-2">Apagar LED 4</button>
+
+  <p class="mt-3">
+    Estado actual: 
+    <strong>{{ estadoLed4() ? 'ENCENDIDO' : 'APAGADO' }}</strong>
+  </p>
+</div>
